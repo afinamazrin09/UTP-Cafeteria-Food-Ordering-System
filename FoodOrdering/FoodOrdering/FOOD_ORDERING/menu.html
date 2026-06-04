@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Boldonse&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/style/styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">
+            <img src="assets/img/TapauTime.png" alt="TapauTime Logo">
+        </div>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="menu.html">Menu</a>
+            <a href="cart.html">Cart</a>
+         
+        </div>
+    </nav>
+
+    <h2>Menu</h2>
+    <div class="search-bar">
+        <input type="text" id="search" placeholder="Search for menu items...">
+      </div>
+          
+    <div class="menu-items">
+        <div class="menu-item">
+            <img src="assets/img/burger.jpeg" alt="Cheese Burger">
+            <h3>Cheese Burger</h3>
+            <span>RM8.99</span>
+            <button onclick="addToCart('Cheese Burger', 8.99)">Add to Cart</button>
+        </div>
+        <div class="menu-item">
+            <img src="assets/img/pizza.jpg" alt="Pepperoni Pizza">
+            <h3>Pepperoni Pizza</h3>
+            <span>RM12.00</span>
+            <button onclick="addToCart('Pepperoni Pizza', 12.00)">Add to Cart</button>
+        </div>
+        <div class="menu-item">
+            <img src="assets/img/fries.gif" alt="French Fries">
+            <h3>French Fries</h3>
+            <span>RM4.99</span>
+            <button onclick="addToCart('French Fries', 4.99)">Add to Cart</button>
+        </div>
+        <div class="menu-item">
+            <img src="assets/img/bolognese.jpg" alt="Bolognese Pasta">
+            <h3>Bolognese Pasta</h3>
+            <span>RM11.99</span>
+            <button onclick="addToCart('Bolognese Pasta', 11.99)">Add to Cart</button>
+        </div>
+        <div class="menu-item">
+            <img src="assets/img/carbonara.jpg" alt="Carbonara Pasta">
+            <h3>Carbonara Pasta</h3>
+            <span>RM11.99</span>
+            <button onclick="addToCart('Carbonara Pasta', 11.99)">Add to Cart</button>
+        </div>
+        <div class="menu-item">
+            <img src="assets/img/fish.jpg" alt="Fish & Chips">
+            <h3>Fish & Chips</h3>
+            <span>RM15.00</span>
+            <button onclick="addToCart('Fish & Chips', 15.00)">Add to Cart</button>
+        </div>
+        <div class="menu-item">
+            <img src="assets/img/mac.jpeg" alt="Mac & Cheese">
+            <h3>Mac & Cheese</h3>
+            <span>RM13.00</span>
+            <button onclick="addToCart('Mac & Cheese', 13.00)">Add to Cart</button>
+        </div>
+        <div class="menu-item">
+            <img src="assets/img/Toast.jpg" alt="Grilled Cheese">
+            <h3>Grilled Cheese</h3>
+            <span>RM10.99</span>
+            <button onclick="addToCart('Grilled Cheese', 10.99)">Add to Cart</button>
+        </div>
+        <div class="menu-item">
+            <img src="assets/img/salad.jpg" alt="Caesar Salad">
+            <h3>Caesar Salad</h3>
+            <span>RM10.50</span>
+            <button onclick="addToCart('Caesar Salad', 10.50)">Add to Cart</button>
+        </div>
+        <div class="menu-item">
+            <img src="assets/img/wing.jpg" alt="Fried Chicken Wing">
+            <h3>Fried Chicken Wing</h3>
+            <span>RM17.00</span>
+            <button onclick="addToCart('Fried Chicken Wing', 17.00)">Add to Cart</button>
+        </div>
+    </div>
+
+    <script src="assets/javascript/menu.js"></script>
+</body>
+</html>

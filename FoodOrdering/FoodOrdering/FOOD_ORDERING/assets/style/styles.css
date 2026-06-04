@@ -1,0 +1,364 @@
+/*body {
+    font-family: "Josefin Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+    margin: 0;
+    padding: 0;
+}*/
+body {
+    background-color: #f5e6c8;
+    color: #000;
+    font-family: "Josefin Sans", sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+/* Only affects index.html */
+.homePage {
+    background: url("../img/TapauBackDrop.png") no-repeat center center fixed;
+    background-size: cover;
+    position: relative;
+    color:white;
+}
+
+/* Add overlay to darken */
+.homePage::before {
+    content: "";
+    position: fixed;
+    top: 0; left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.4); /* opacity layer */
+    z-index: -1;
+}
+/* Only for homepage hero text */
+.homePage .container {
+    text-align: center;
+    color: white;
+}
+
+.container h1, 
+.container p, 
+.container button {
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.6); /* subtle dark glow */
+}
+
+.AdminPage{
+    background: url("../img/TapauBackDrop.png") no-repeat center center fixed;
+    background-size: cover;
+    position: relative;
+}
+.AdminPage::before {
+    content: "";
+    position: fixed;
+    top: 0; left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.4); /* opacity layer */
+    z-index: -1;
+}
+.AdminPage h1 {
+    color: white;
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.6);
+  }
+  
+
+
+.navbar {
+    background: #5e2a1c;
+    color: #097d4c;
+    padding: 10px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: relative;  /* 🔥 this ensures it appears above overlays */
+    z-index: 10;          /* 🔥 this makes sure it's clickable */
+}
+
+.logo img {
+    height: 60px;
+    width: auto;
+    display: block;
+}
+
+
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.nav-links a {
+    color: #f1ead1;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+
+.container {
+    width: 80%;
+    margin: auto;
+    overflow: hidden;
+    position: relative;
+    z-index: 1;
+    text-align: center;
+}
+
+.card {
+    background: white;
+    padding: 15px;
+    margin: 10px;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+button {
+    background-color: #097d4c;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    font-weight: bold;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+button:hover {
+    background-color: #065f38;
+    transform: scale(1.03);
+}
+
+.menu-item img {
+    width: 200px; 
+    height: 150px; 
+    object-fit: cover; 
+    border-radius: 5px; 
+}
+
+
+/* styles.css menu*/
+
+body {
+    font-family: "Boldonse", system-ui;
+    margin: 0;
+    padding: 0;
+    background-color: #F5E6C8;
+    text-align: center;
+}
+
+header {
+    background: #5A2D1F;
+    padding: 15px;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+header img {
+    height: 50px;
+    margin-left: 20px;
+}
+.menu-items {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.search-bar {
+    width: 100%;
+    max-width: 500px;
+    margin: 20px auto;
+    text-align: center;
+}
+
+.search-bar input[type="text"] {
+    width: 100%;
+    padding: 12px 15px;
+    font-size: 16px;
+    border: 2px solid #ccc;
+    border-radius: 8px;
+    outline: none;
+    transition: 0.3s border-color ease-in-out;
+}
+
+.search-bar input[type="text"]:focus {
+    border-color: #097d4c; /* highlight color on focus */
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+nav ul li {
+    display: inline;
+    margin: 0 15px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+#featured {
+    margin-top: 50px
+}
+
+
+.modal {
+    display: none; /* Initially hidden */
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.modal-content {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    width: 300px;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.3);
+}
+
+.modal-content button {
+    background-color: #28a745;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+/*checkout*/
+form {
+    display: flex;
+    flex-direction: column; /* Stack inputs vertically */
+    gap: 15px; /* Adds space between inputs */
+    width: 100%;
+    max-width: 400px; /* Adjust form width */
+    margin: auto; /* Center form */
+}
+
+label {
+    font-weight: bold;
+}
+
+.checkoutFont{
+    font-family: "Boldonse", system-ui;
+  font-weight: 700;
+  font-size: 36px;
+  color: #222;
+  text-shadow: none;
+  z-index: 1; /* makes sure it sits on top */
+
+}
+
+/*Cart Page Style*/
+/* === Cart Page Styles === */
+.cart-container {
+    max-width: 800px;
+    margin: auto;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+}
+
+th, td {
+    padding: 10px;
+    text-align: center;
+    border-bottom: 1px solid #ddd;
+}
+
+th {
+    background-color: #f0f0f0;
+}
+
+.quantity-btn {
+    padding: 5px 10px;
+    margin: 0 5px;
+    cursor: pointer;
+}
+
+.remove-btn {
+    background-color: red;
+    color: white;
+    padding: 5px 10px;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.checkout-btn {
+    display: block;
+    width: 100%;
+    background-color: #28a745;
+    color: white;
+    padding: 10px;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+    font-size: 16px;
+    text-align: center;
+}
+
+.checkout-btn:hover {
+    background-color: #218838;
+}
+
+/*register login css*/
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    max-width: 400px;
+    margin: auto;
+    padding: 20px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+form input {
+    padding: 10px;
+    font-size: 16px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+form button {
+    background-color: #097d4c;
+    color: white;
+    border: none;
+    padding: 10px;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+form button:hover {
+    background-color: #065f38;
+}
+
+label {
+    font-weight: bold;
+    text-align: left;
+}

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Admin - Menu</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Boldonse&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/style/styles.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="logo">
+      <img src="assets/img/TapauTime.png" alt="TapauTime Logo">
+    </div>
+    <div class="nav-links">
+      <a href="admin-home.html">Home</a>
+      <a href="admin-order.html">Manage Order</a>
+      <a href="admin-menu.html">Manage Menu</a>
+      <a href="#" onclick="logout()">Logout</a>   
+  </div>
+  </nav>
+
+  <div class="container">
+    <h1>Manage Menu</h1>
+    <button onclick="addItem()">Add New Item</button>
+    <table>
+      <thead>
+        <tr>
+          <th>Name</th>
+          <th>Price (RM)</th>
+          <th>Action</th>
+        </tr>
+      </thead>
+      <tbody id="menu-body">
+        <!-- Menu items load here -->
+      </tbody>
+    </table>
+  </div>
+
+  <script src="assets/javascript/admin-menu.js"></script>
+  <script src="assets/javascript/admin-shared.js"></script>
+</body>
+</html>

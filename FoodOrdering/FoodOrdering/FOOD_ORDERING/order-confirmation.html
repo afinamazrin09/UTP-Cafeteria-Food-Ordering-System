@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Order Status</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Boldonse&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/style/styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">
+            <img src="assets/img/TapauTime.png" alt="TapauTime Logo">
+        </div>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="menu.html">Menu</a>
+            <a href="cart.html">Cart</a>
+        </div>
+    </nav>
+
+    <div class="container">
+        <h1>Order Status</h1>
+        <div id="status-box">
+            <p><strong>Order ID:</strong> #12345</p>
+            <p><strong>Status:</strong> <span id="order-status">Preparing</span></p>
+        </div>
+    </div>
+
+    <script>
+        // Simulated real-time update
+        const statuses = ["Preparing", "Cooking", "On the way", "Delivered"];
+        let index = 0;
+        setInterval(() => {
+            index = (index + 1) % statuses.length;
+            document.getElementById("order-status").innerText = statuses[index];
+        }, 5000); // Change every 5 seconds
+    </script>
+</body>
+</html>

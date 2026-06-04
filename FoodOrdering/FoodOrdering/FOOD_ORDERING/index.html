@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="icon" href="assets/img/TapauTime.png">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food Ordering System</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Boldonse&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/style/styles.css">
+</head>
+<body class = "homePage">
+    <nav class="navbar">
+        <div class="logo">
+            <img src="assets/img/TapauTime.png" alt="TapauTime Logo">
+        </div>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="register.html">Register</a>
+            <a href="login.html">Login</a>
+        </div>
+    </nav>
+    
+    
+
+    <div class="container">
+        <h1>TAPAU TIME</h1>
+        <h1>Welcome to Our Food Ordering System</h1>
+        <p>Delicious meals at your fingertips.</p>
+        <button onclick="handleOrder()">Order Now</button>
+    </div>
+    <script>
+        const user = JSON.parse(localStorage.getItem("loggedInUser"));
+        if (user) {
+            const nav = document.querySelector(".nav-links");
+
+            // Add a visual greeting or logout button if you like
+            if (user.role === "admin") {
+                nav.innerHTML += `<a href="admin-order.html">View Orders</a>`;
+                nav.innerHTML += `<a href="admin-menu.html">Manage Menu</a>`;
+            } else {
+                nav.innerHTML += `<a href="cart.html">Cart</a>`;
+                nav.innerHTML += `<a href="order-status.html">My Orders</a>`;
+            }
+            nav.innerHTML += `<a href="#" onclick="logout()">Logout</a>`;
+
+        }
+    </script>
+        <script src="assets/javascript/logout.js"></script>
+
+</body>
+    
+</body>
+</html>

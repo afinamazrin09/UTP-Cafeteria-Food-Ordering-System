@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Checkout</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Boldonse&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/style/styles.css">
+</head>
+<body>
+    
+    <nav class="navbar">
+        <div class="logo">
+            <img src="assets/img/TapauTime.png" alt="TapauTime Logo">
+        </div>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="menu.html">Menu</a>
+            <a href="cart.html">Cart</a>
+          
+        </div>
+    </nav>
+
+    <div class="container">
+        <h1 class="checkoutFont">Checkout</h1>
+        <form id="checkout-form">
+            <label>Name:</label>
+            <input type="text" required><br>
+
+            <label>Address:</label>
+            <input type="text" required><br>
+
+            <label>Phone:</label>
+            <input type="text" required><br>
+
+            <label>Email:</label>
+            <input type="email" required><br>
+
+            <label>Payment Method:</label>
+            <select required>
+                <option>Cash on Delivery</option>
+                <option>Online Payment</option>
+            </select><br>
+
+            <button type="button" onclick="showConfirmation()">Place Order</button>
+        </form>
+    </div>
+
+    <div id="order-modal" class="modal">
+        <div class="modal-content">
+            <h2>Thank You for Your Order!</h2>
+            <p>Your order has been placed successfully.</p>
+            <a href="order-confirmation.html"><button>View Order Status</button></a>
+        </div>
+    </div>
+    <script src="assets/javascript/checkout.js"></script>
+</body>
+</html>

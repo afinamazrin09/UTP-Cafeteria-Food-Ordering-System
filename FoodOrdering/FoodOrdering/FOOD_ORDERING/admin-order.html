@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Admin - Orders</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Boldonse&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/style/styles.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="logo">
+      <img src="assets/img/TapauTime.png" alt="TapauTime Logo">
+    </div>
+    <div class="nav-links">
+      <a href="admin-home.html">Home</a>
+      <a href="admin-order.html">Manage Order</a>
+      <a href="admin-menu.html">Manage Menu</a>
+      <a href="#" onclick="logout()">Logout</a>   
+  </div>
+  </nav>
+
+  <div class="container">
+    <h1>Incoming Orders</h1>
+    <table>
+      <thead>
+        <tr>
+          <th>Order ID</th>
+          <th>Customer</th>
+          <th>Items</th>
+          <th>Status</th>
+          <th>Update</th>
+        </tr>
+      </thead>
+      <tbody id="order-table-body">
+        <!-- Orders load here -->
+      </tbody>
+    </table>
+  </div>
+
+  <script src="assets/javascript/admin-orders.js"></script>
+  <script src="assets/javascript/admin-shared.js"></script>
+</body>
+</html>
